@@ -16,7 +16,7 @@ Things to try:
 What differs from the real app:
 
 - **No AI model runs.** Its few answers were written in advance.
-- Accounts, copies of your data and connecting a calendar need the server, so they are left out.
+- Accounts, copies of your data, connecting a calendar and sharing dinners with Mealie need the server. The demo only shows where they are.
 - The date is fixed at Wednesday, December 23, 2026, and the planner covers mid-November to the end of January.
 
 Bible verses are from the World English Bible, which is in the public domain. Fonts: Bricolage Grotesque, Figtree and Pinyon Script (SIL Open Font License). Icons: Lucide (ISC). The licences are in `licenses/`.
