@@ -12,6 +12,7 @@ Things to try:
 - Open "calendar appointments to approve" and choose what may show in the planner.
 - Tap "Change look" beside Habits, or change the colours in Notebook, Settings.
 - Ask Swatch, "What did we have for dinner last week?"
+- Tap "Set up 2027" and find a word for the year.
 
 What differs from the real app:
 
